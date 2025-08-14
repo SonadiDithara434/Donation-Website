@@ -1,3 +1,27 @@
-*.env
+# ==== Secrets / Environment ====
+# Keep all env files out of git
 .env
+*.env
+.env.*.local
 backend/.env
+frontend/.env
+
+# ==== Node / Frontend (React/Vite/Next) ====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.parcel-cache/
+.eslintcache
+.stylelintcache
+.cache/
+dist/
+build/
+.next/
+.out/
+.nuxt/
+.svelte-kit/
+vite.svg
+coverage/
+*.tsbuildinfo
